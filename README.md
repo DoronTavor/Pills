@@ -30,6 +30,18 @@ cd client && npm run dev     # http://localhost:5173
 
 The client dev server proxies `/api` to the server, so open http://localhost:5173.
 
+### In VS Code
+
+Open the repository folder, then either:
+
+- **Run and Debug** (Ctrl/Cmd+Shift+D) → **Run Pills (server + client)** → F5. This starts
+  the API with breakpoints attached, starts Vite, and opens the app in Chrome.
+- Or **Run Task** (Ctrl/Cmd+Shift+P → "Run Task") → **dev**, which starts both dev servers
+  in their own terminals without a debugger.
+
+First time only, run the **install** task (or the two `npm install` commands above). A
+`.env` file is optional — the server starts fine without one.
+
 ### Configuration
 
 Everything lives in `server/.env` (see `server/.env.example`):

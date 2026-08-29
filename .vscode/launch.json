@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug server",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/src/index.js",
+      "cwd": "${workspaceFolder}/server",
+      "console": "integratedTerminal",
+      "restart": true
+    },
+    {
+      "name": "Open client in Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/client/src",
+      "preLaunchTask": "client: dev"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run Pills (server + client)",
+      "configurations": ["Debug server", "Open client in Chrome"],
+      "stopAll": true
+    }
+  ]
+}
